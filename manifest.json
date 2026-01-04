@@ -1,0 +1,10 @@
+{
+  "id": "timeboxer-sync",
+  "name": "Timeboxer Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Sync notes with Timeboxer app via Firebase",
+  "author": "Miguel Hamdi",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

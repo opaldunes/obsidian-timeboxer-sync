@@ -1,0 +1,18 @@
+/* Timeboxer Sync Plugin Styles */
+
+.timeboxer-status-container {
+  padding: 10px 0;
+  border-top: 1px solid var(--background-modifier-border);
+  margin-top: 10px;
+}
+
+.timeboxer-status-text {
+  margin: 5px 0;
+  color: var(--text-muted);
+  font-size: 0.9em;
+}
+
+/* Settings section styling */
+.setting-item-heading h3 {
+  margin-top: 20px;
+}
